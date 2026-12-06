@@ -26,12 +26,12 @@ public class NumberSorter {
         Stack<Integer> srcStack = new Stack<>();
         Stack<Integer> destStack = new Stack<>();
 
-        // Step 1: Push all numbers onto srcStack
+        // Step 1: Push all elements onto srcStack
         for (int number : numbers) {
             srcStack.push(number);
         }
 
-        // Step 2: Sort using the two stacks
+        // Step 2: Sort using two stacks
         while (!srcStack.isEmpty()) {
 
             int next = srcStack.pop();
@@ -45,11 +45,11 @@ public class NumberSorter {
             destStack.push(next);
         }
 
-        // Step 3: Print the sorted numbers
+        // Step 3: Print sorted numbers in the correct order
         System.out.print("Sorted: ");
 
-        while (!destStack.isEmpty()) {
-            System.out.print(destStack.pop() + " ");
+        for (Integer number : destStack) {
+            System.out.print(number + " ");
         }
 
         System.out.println();
