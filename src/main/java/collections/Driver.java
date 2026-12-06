@@ -1,13 +1,15 @@
+
 package collections;
 
 /**
- * Simple Driver to test the {@link NameManager} and {@link NumberSorter} classes.
+ * Simple Driver to test the NameManager and NumberSorter classes.
  *
  * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
  */
 public class Driver {
 
     public static void main(String[] args) {
+
         // Test the Name Manager
         NameManager manager = new NameManager();
 
@@ -16,9 +18,11 @@ public class Driver {
         manager.addName("P.Smith");
         manager.addName("Peter Jonathan Smythton");
         manager.addName("P.Thompson");
+
         manager.printNames();
 
         manager.removeLongNames();
+
         manager.printNames();
 
         // Test the Number Sorter
