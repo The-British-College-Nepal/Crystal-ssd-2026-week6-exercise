@@ -9,6 +9,7 @@ package collections;
 public class Driver {
 
     public static void main(String[] args) {
+
         // Test the Name Manager
         NameManager manager = new NameManager();
 
